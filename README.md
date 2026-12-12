@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi, I'm Mohamed Elgazzar
 
-<!--
-**mohamedelgazzar-ai/mohamedelgazzar-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI/ML Engineer working on NLP, LLM applications and Computer Vision, with a strong interest in Arabic NLP.
+M.Sc. student in Computer Engineering at Dokuz Eylül University, İzmir, Türkiye.
 
-Here are some ideas to get you started:
+### What I work with
+- **Languages:** Python, SQL, Java, C#, JavaScript
+- **AI / ML:** TensorFlow, Keras, scikit-learn, Hugging Face Transformers (BART), Gemini API, spaCy, OpenCV, YOLOv3, DeepFace
+- **Data & apps:** pandas, NumPy, Matplotlib, Streamlit, Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently
+- Building portfolio projects in LLM apps, RAG and AI automation
+- Co-founder of [Bta3 Anime](https://www.youtube.com/@Bta3AnimeOfficial), an Arabic YouTube channel (3.4M+ subscribers) making story-driven videos with generative AI
+
+### Languages
+Arabic (native) · English (fluent) · Turkish (B2)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/mohamedelgazzar-ai)
